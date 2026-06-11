@@ -1,3 +1,7 @@
 experiencia_laboral_crud
+main
 lastupdate.tmp
 .scannerwork/
+swagger/**
+!swagger/swagger.json
+!swagger/swagger.yml
